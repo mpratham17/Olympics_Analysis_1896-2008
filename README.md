@@ -92,7 +92,7 @@ Each row represents one medal won by one athlete and includes:
 
 1. Clone the repository:
 ```bash
-   git clone https://github.com/YOUR_USERNAME/olympics-data-analysis.git
+   git clone https://github.com/mpratham17/Olympics_Analysis_1896-2008.git
    cd olympics-data-analysis
 ```
 
